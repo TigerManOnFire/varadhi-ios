@@ -1,9 +1,6 @@
-> **DRAFT — pending counsel review.** This text has not been reviewed by a lawyer. It states the
-> intended terms; the final licence may change before the first stable release.
-
 # Varadhi SDK License
 
-Version 1.0 (draft). Copyright (c) 2026 Varadhi. All rights reserved.
+Version 1.0. Copyright (c) 2026 Varadhi. All rights reserved.
 
 This licence covers the Varadhi software development kits and tools as distributed in binary or
 compiled form, including the npm packages `@varadhihq/core`, `@varadhihq/react-native` and
@@ -89,5 +86,4 @@ PAID US FOR THE SDK (WHICH IS NOTHING UNDER THIS LICENCE) AND 100 US DOLLARS.
 
 We may publish new versions of this licence. Each release of the SDK is governed by the licence
 that accompanies it. If any provision of this licence is held unenforceable, the rest remains in
-effect. This licence is the entire agreement between you and us about the SDK. [Governing law and
-venue: to be set by counsel.]
+effect. This licence is the entire agreement between you and us about the SDK.
