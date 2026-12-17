@@ -1,9 +1,9 @@
 // swift-tools-version:6.0
-// Varadhi iOS SDK 1.0.0-rc.10, binary distribution (generated for each release; do not edit by hand).
+// Varadhi iOS SDK 1.0.0-rc.11, binary distribution (generated for each release; do not edit by hand).
 import PackageDescription
 
 let repo = "TigerManOnFire/varadhi-ios"
-let version = "1.0.0-rc.10"
+let version = "1.0.0-rc.11"
 
 func binary(_ file: String, _ name: String, _ checksum: String) -> Target {
     .binaryTarget(
@@ -30,12 +30,12 @@ let package = Package(
         .plugin(name: "VaradhiAppIntents", targets: ["VaradhiAppIntents"]),
     ],
     targets: [
-        binary("VaradhiCore.xcframework", "VaradhiCore", "23cd9b34323e1ec3d465c1ff40eb24b1570bccbeb74125b0f422aa43942f1d16"),
-        binary("Varadhi.xcframework", "Varadhi", "7ec241e01b276a36b1c31bbee108b0f6fda4f06b0ca83550962771c0bce3d37e"),
-        binary("VaradhiIntents.xcframework", "VaradhiIntents", "5de15e894cc7665c754038553accc6b7129512ed8b51738c576bc110b852253f"),
-        binary("VaradhiDeclare.xcframework", "VaradhiDeclare", "38a7b21d1b6e7a93c3311028ef9ba028544b1bde96e7ab62d64df45ba395ed44"),
+        binary("VaradhiCore.xcframework", "VaradhiCore", "b4f37a26195ba5441aac0e45804cdae4a8dac7fda382c275a94287bf84d9678b"),
+        binary("Varadhi.xcframework", "Varadhi", "ea6eca9e96a5a541cd619241f7876efae87d02486fa15653d13c9b2cea28e0ca"),
+        binary("VaradhiIntents.xcframework", "VaradhiIntents", "67d38cf91c0a4d86993b26e8f45ee8fdeecf56b6d29eeb207e29362ab1f6c1f2"),
+        binary("VaradhiDeclare.xcframework", "VaradhiDeclare", "af8c2d278d8863942eb091d5d0281eaf93345a6c46bf4406baf3d05eb3cf8165"),
         // The code generators (macOS, universal): run through the two command plugins.
-        binary("VaradhiTools.artifactbundle", "VaradhiTools", "d4f4ffea52b053858194350fdcdd15cf4ec471900142840b9b7eaf0896d8bba7"),
+        binary("VaradhiTools.artifactbundle", "VaradhiTools", "7077096c2747bab9732cee5872321fd1c1f5a3fef59bdea74ed9e9b4802e5698"),
         command("VaradhiManifest", verb: "varadhi-manifest",
                 "Print the manifest of a VaradhiDeclare declaration (varadhi-manifest <Declaration.swift> -o manifest.json)"),
         command("VaradhiAppIntents", verb: "varadhi-appintents",
