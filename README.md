@@ -1,16 +1,16 @@
 # Varadhi for iOS
 
-Binary Swift package of the [Varadhi](https://varadhi.dev) iOS SDK, version **1.0.0-rc.17**.
+Binary Swift package of the [Varadhi](https://varadhi.dev) iOS SDK, version **1.0.0-rc.18**.
 Varadhi is MCP for mobile apps: it connects your app's tools to the assistants your users already
 use, with on-device consent.
 
 ## Install
 
 Xcode: **File → Add Package Dependencies…** → `https://github.com/TigerManOnFire/varadhi-ios`, rule
-**Exact Version** `1.0.0-rc.17`. Or in `Package.swift`:
+**Exact Version** `1.0.0-rc.18`. Or in `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/TigerManOnFire/varadhi-ios", exact: "1.0.0-rc.17")
+.package(url: "https://github.com/TigerManOnFire/varadhi-ios", exact: "1.0.0-rc.18")
 ```
 
 | Product | Link it when |
@@ -32,7 +32,7 @@ They are signed. Public enums may gain cases in later versions: a `switch` over 
 at the version your app uses, then run them from your app's directory:
 
 ```bash
-git clone --depth 1 --branch 1.0.0-rc.17 https://github.com/TigerManOnFire/varadhi-ios ~/varadhi-ios
+git clone --depth 1 --branch 1.0.0-rc.18 https://github.com/TigerManOnFire/varadhi-ios ~/varadhi-ios
 swift package --package-path ~/varadhi-ios --disable-sandbox varadhi-manifest \
     JournalManifest.swift -o varadhi/manifest.json
 swift package --package-path ~/varadhi-ios --disable-sandbox varadhi-appintents \
