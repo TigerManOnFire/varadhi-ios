@@ -1,16 +1,16 @@
 # Varadhi for iOS
 
-Binary Swift package of the [Varadhi](https://varadhi.dev) iOS SDK, version **1.0.0-rc.18**.
+Binary Swift package of the [Varadhi](https://varadhi.dev) iOS SDK, version **1.0.0-rc.19**.
 Varadhi is MCP for mobile apps: it connects your app's tools to the assistants your users already
 use, with on-device consent.
 
 ## Install
 
 Xcode: **File → Add Package Dependencies…** → `https://github.com/TigerManOnFire/varadhi-ios`, rule
-**Exact Version** `1.0.0-rc.18`. Or in `Package.swift`:
+**Exact Version** `1.0.0-rc.19`. Or in `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/TigerManOnFire/varadhi-ios", exact: "1.0.0-rc.18")
+.package(url: "https://github.com/TigerManOnFire/varadhi-ios", exact: "1.0.0-rc.19")
 ```
 
 | Product | Link it when |
@@ -22,7 +22,7 @@ Xcode: **File → Add Package Dependencies…** → `https://github.com/TigerMan
 
 Requirements: iOS 17 or later, Xcode 16 or later. The frameworks are dynamic, built with library
 evolution (iOS device arm64, simulator arm64 and x86_64), and carry their own localized strings.
-They are signed. Public enums may gain cases in later versions: a `switch` over one needs
+They are unsigned. Public enums may gain cases in later versions: a `switch` over one needs
 `@unknown default`.
 
 ## Code generators
@@ -32,7 +32,7 @@ They are signed. Public enums may gain cases in later versions: a `switch` over 
 at the version your app uses, then run them from your app's directory:
 
 ```bash
-git clone --depth 1 --branch 1.0.0-rc.18 https://github.com/TigerManOnFire/varadhi-ios ~/varadhi-ios
+git clone --depth 1 --branch 1.0.0-rc.19 https://github.com/TigerManOnFire/varadhi-ios ~/varadhi-ios
 swift package --package-path ~/varadhi-ios --disable-sandbox varadhi-manifest \
     JournalManifest.swift -o varadhi/manifest.json
 swift package --package-path ~/varadhi-ios --disable-sandbox varadhi-appintents \
@@ -46,11 +46,11 @@ and write the output file.
 
 | File | SHA-256 (`swift package compute-checksum`) |
 |---|---|
-| `VaradhiCore.xcframework.zip` | `990f343affa734961a67a18ab31a3efffb2322e390deedc245032ecbc506a566` |
-| `Varadhi.xcframework.zip` | `e081bf18a1b81b9263741ed4705fd87e3195d40e246a2a40e5189a3d6f13e87b` |
-| `VaradhiIntents.xcframework.zip` | `3291c177570fce27e2a04d709ba33759ded6cb3da2db938713863ee32326c4b1` |
-| `VaradhiDeclare.xcframework.zip` | `10734550ca1f1afb98ed5af3459efcfe437764c758525b3f78123999aefd7a52` |
-| `VaradhiTools.artifactbundle.zip` | `f609ebec659949a53ffd3cc1f2fd324a145942ab479e21114e30a7c3e591f89c` |
+| `VaradhiCore.xcframework.zip` | `25e3a72671ca0ce7bebbe1f39e23626d6ab4f71d5e987ceed4515267af4f73c9` |
+| `Varadhi.xcframework.zip` | `ba7ea061e1b61e2a44704ef0fa0ca76339f1d05ed4a05cb93f4ac4b592ac0ab8` |
+| `VaradhiIntents.xcframework.zip` | `0e702c207d90db9ce876dc53708a64ef37f956761bd2fb223d6d5ba911b462ad` |
+| `VaradhiDeclare.xcframework.zip` | `d2e900d271131ee75d0012ac0260df5db522047d670a4108d79b643b83fb08e2` |
+| `VaradhiTools.artifactbundle.zip` | `4fc139a07a5d831106b1736c6850571c97756d81fb17afd60366080e754c76a6` |
 
 The guide lives at <https://varadhi.dev>. This repository holds only the generated
 `Package.swift`, the plugins' entry points (`Plugins/`, a few lines each that run the tools),
